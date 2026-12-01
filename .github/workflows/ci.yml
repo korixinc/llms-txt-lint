@@ -23,7 +23,7 @@ jobs:
           - os: macos-latest
             node: 22
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - uses: actions/setup-node@v4
         with:
           node-version: ${{ matrix.node }}
@@ -33,7 +33,7 @@ jobs:
     name: Action self test
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - name: Valid file passes
         uses: ./
         with:
@@ -59,7 +59,7 @@ jobs:
       matrix:
         site: [llmstxt.org, docs.anthropic.com, svelte.dev, korixinc.com]
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - uses: actions/setup-node@v4
         with:
           node-version: 22
